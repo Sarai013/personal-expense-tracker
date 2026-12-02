@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Development tools
+.pytest_cache/
+.ruff_cache/
+.import_linter_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local configuration
+.vscode/
+.env
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Coverage
+.coverage
+htmlcov/
