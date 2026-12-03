@@ -1,0 +1,13 @@
+from typing import Protocol
+
+from src.domain.entities import Budget, Expense
+
+
+class ExpenseRepository(Protocol):
+    def save_budget(self, budget: Budget) -> None: ...
+
+    def get_budget(self, category: str) -> Budget | None: ...
+
+    def add_expense(self, expense: Expense) -> None: ...
+
+    def list_expenses(self, month: str) -> list[Expense]: ...
